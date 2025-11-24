@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maryam Liza - Roti Canai Shop</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <meta name="description" content="Maryam Liza - Toko Roti Canai dengan menu lezat, layanan cepat, dan desain elegan.">
+</head>
+<body>
+  <header>
+  <h1>Maryam Liza</h1>
+  <p>Roti Canai</p>
+  </header>
+  <nav>
+    <a href="#" data-page="home">Home</a>
+    <a href="#" data-page="menu">Menu</a>
+    <a href="#" data-page="order">Order Now</a>
+    <a href="#" data-page="contact">Contact Us</a>
+  </nav>
+  <main class="container">
+    <!-- Home Page -->
+    <section id="home" class="page" style="display:none;">
+      <h2>Roti Canai Hangat, Lembut, dan Renyah – Coba Sekarang!</h2>
+      <p>Rasakan sensasi roti canai otentik yang fresh, gurih, dan bikin ketagihan. Pesan sekarang, nikmati kelezatannya!</p>
+      <!-- Gambar di bagian Home dihapus sesuai permintaan -->
+      <!-- Testimoni -->
+      <div class="testimoni-section">
+        <h4><i class="fa-solid fa-star" style="color:#FFD700;"></i> Testimoni Pelanggan</h4>
+        <div class="testimoni-list">
+          <div class="testimoni-item">
+            <i class="fa-solid fa-user"></i>
+            <p>“Roti canainya super lembut dan renyah! Anak-anak suka banget.”</p>
+            <span>– Dedy, Balikpapan</span>
+          </div>
+          <div class="testimoni-item">
+            <i class="fa-solid fa-user"></i>
+            <p>“Baru kali ini makan roti canai seenak ini, recommended!”</p>
+            <span>– Ahmad, Balikpapan</span>
+          </div>
+          <div class="testimoni-item">
+            <i class="fa-solid fa-user"></i>
+            <p>“Pelayanan cepat, roti canai selalu fresh dan hangat.”</p>
+            <span>– Dewi, Samarinda</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Menu Page -->
+    <section id="menu" class="page" style="display:none;">
+      
+      <div class="menu-list">
+        <div class="menu-item">
+          <img src="c:/Users/LENOVO X390/Downloads/WhatsApp Image 2025-09-28 at 00.05.24.jpeg" alt="Roti Canai Original">
+          <h3>Roti Canai Original</h3>
+          <p>Roti canai klasik, lembut dan gurih.</p>
+          <div class="price">Rp 5.000</div>
+        </div>
+        <div class="menu-item">
+          <img src="c:/Users/LENOVO X390/Downloads/WhatsApp Image 2025-09-28 at 00.05.25.jpeg" alt="Roti Canai Coklat">
+          <h3>Roti Canai Coklat</h3>
+          <p>Roti canai dengan isian coklat lumer.</p>
+          <div class="price">Rp 6.000</div>
+        </div>
+        <div class="menu-item">
+          <img src="c:/Users/LENOVO X390/Downloads/WhatsApp Image 2025-09-28 at 09.59.38.jpeg" alt="Bumbu Kari">
+          <h3>Bumbu Kari</h3>
+          <p>Bumbu kari siap pakai, cocok untuk roti canai dan masakan lainnya.<br><strong>500g</strong></p>
+          <div class="price">Rp 50.000</div>
+        </div>
+        <div class="menu-item">
+          <img src="c:/Users/LENOVO X390/Downloads/WhatsApp Image 2025-09-28 at 09.59.39.jpeg" alt="Bumbu Rendang">
+          <h3>Bumbu Rendang</h3>
+          <p>Bumbu rendang khas, gurih dan pedas, cocok untuk lauk dan roti canai.<br><strong>500g</strong></p>
+          <div class="price">Rp 50.000</div>
+        </div>
+      </div>
+      </div>
+    </section>
+    <!-- Order Now Page -->
+    <section id="order" class="page" style="display:none;">
+      <h2>Order Now</h2>
+      <form class="order-form">
+        <label for="name">Nama:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="menu">Pilih Menu:</label>
+        <select id="menu" name="menu" required>
+          <option value="Roti Canai Original">Roti Canai Original</option>
+          <option value="Roti Canai Coklat">Roti Canai Coklat</option>
+          <option value="Bumbu Kari">Bumbu Kari</option>
+          <option value="Bumbu Rendang">Bumbu Rendang</option>
+        </select>
+        <label for="topping">Topping (opsional):</label>
+        <div id="topping">
+          <label><input type="checkbox" name="topping" value="Keju"> Keju</label>
+          <label><input type="checkbox" name="topping" value="Coklat"> Coklat</label>
+          <label><input type="checkbox" name="topping" value="Coklat Keju"> Coklat Keju</label>
+        </div>
+        </select>
+        <label for="qty">Jumlah:</label>
+        <input type="number" id="qty" name="qty" min="1" value="1" required>
+        <label for="notes">Catatan:</label>
+        <textarea id="notes" name="notes" rows="2" placeholder="Catatan tambahan..."></textarea>
+        <button type="submit">Pesan Sekarang</button>
+      </form>
+    </section>
+    <!-- Contact Us Page -->
+    <section id="contact" class="page" style="display:none;">
+      <h2>Contact Us</h2>
+      <div class="contact-info">
+  <p><i class="fa-solid fa-location-dot" style="color:#ff2d2d;"></i> <strong>Alamat:</strong> Jl. Roti Canai No. 12, Jakarta</p>
+  <p><i class="fa-brands fa-whatsapp" style="color:#25D366;"></i> <strong>WhatsApp:</strong> <a href="https://wa.me/6281234567890" style="color:#ff0000;">+62 812-3456-7890</a></p>
+  <p><i class="fa-solid fa-envelope" style="color:#ff2d2d;"></i> <strong>Email:</strong> <a href="mailto:info@maryamliza.com" style="color:#ff0000;">info@maryamliza.com</a></p>
+  <p><i class="fa-brands fa-instagram" style="color:#E4405F;"></i> <strong>Instagram:</strong> <a href="https://instagram.com/maryamliza" style="color:#ff0000;">@maryamliza</a></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+      <a id="waOrderBtn" href="https://wa.me/6281234567890?text=Halo%20Maryam%20Liza,%20saya%20ingin%20order%20roti%20canai." target="_blank" class="wa-order-btn" style="display:inline-block;margin-top:1.2rem;background:#25D366;color:#fff;padding:0.8rem 1.5rem;border-radius:6px;font-size:1.1rem;font-weight:bold;text-decoration:none;"><i class="fa-brands fa-whatsapp"></i> Order via WhatsApp</a>
+    &copy; 2025 Maryam Liza. All rights reserved.
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
